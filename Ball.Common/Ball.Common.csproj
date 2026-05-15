@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<!-- ОБЯЗАТЕЛЬНО: Добавьте -windows в конец -->
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<!-- ОБЯЗАТЕЛЬНО: Включите WinForms -->
+		<UseWindowsForms>true</UseWindowsForms>
+		<!-- Это подавит ошибки с неймспейсами по умолчанию -->
+		<ImplicitUsings>disable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+</Project>

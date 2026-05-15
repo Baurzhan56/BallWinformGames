@@ -1,0 +1,12 @@
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\Ball.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\Ball.Common.AssemblyInfoInputs.cache
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\Ball.Common.AssemblyInfo.cs
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\Ball.Common.csproj.CoreCompileInputs.cache
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\Ball.Common.sourcelink.json
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\bin\Debug\net8.0-windows\Ball.Common.deps.json
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\bin\Debug\net8.0-windows\Ball.Common.dll
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\bin\Debug\net8.0-windows\Ball.Common.pdb
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\Ball.Common.dll
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\refint\Ball.Common.dll
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\Ball.Common.pdb
+C:\Users\Баур\source\repos\OOP_17_Curator\BallGameApp\Ball.Common\obj\Debug\net8.0-windows\ref\Ball.Common.dll

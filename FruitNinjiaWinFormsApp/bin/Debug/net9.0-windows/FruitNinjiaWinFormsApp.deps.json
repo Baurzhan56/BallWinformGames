@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "FruitNinjiaWinFormsApp/1.0.0": {
+        "dependencies": {
+          "Ball.Common": "1.0.0"
+        },
+        "runtime": {
+          "FruitNinjiaWinFormsApp.dll": {}
+        }
+      },
+      "Ball.Common/1.0.0": {
+        "runtime": {
+          "Ball.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FruitNinjiaWinFormsApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ball.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
